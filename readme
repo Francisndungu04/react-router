@@ -1,0 +1,21 @@
+# React Router Movie App
+
+This is a simple React application that displays a list of movies. Each movie includes a title, poster, description, and trailer link. The app uses **React Router** to handle navigation between the homepage and individual movie detail pages.
+
+## 📌 Features
+
+- Home page showing movie cards with poster and title
+- Click on a movie card to view:
+  - Movie description
+  - Embedded YouTube trailer
+- Navigate back to home from the movie detail page using a button
+- Built using **React Router v6**
+
+## 🛠 Technologies Used
+
+- React
+- React Router DOM
+- JavaScript (ES6)
+- HTML/CSS
+
+## 📂 Project Structure
